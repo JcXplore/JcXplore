@@ -1,59 +1,72 @@
-<p align="center">
-  <img src="assets/banner.svg" width="100%" alt="John Christian Austria. Junior developer, BSIT at Tarlac State University. Mobile dev, full stack, AI and ML." />
+<p>
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/atlas/hero-mobile-dark.webp">
+  <source media="(max-width: 700px)" srcset="assets/atlas/hero-mobile.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/atlas/hero-dark.webp">
+  <img src="assets/atlas/hero.webp" width="100%" alt="John Christian Austria · AI engineer and app developer · Tarlac City, Philippines">
+</picture>
 </p>
 
-<p align="center">
-  <img src="assets/badge-bsit.svg" alt="BSIT, Tarlac State University" />
-  <img src="assets/badge-cumlaude.svg" alt="Cum Laude, 2026" />
-  <img src="assets/badge-open.svg" alt="Open to junior developer roles" />
+I build web and mobile apps, from an offline sign language translator to a gallery for digital artists. **I’m open to junior developer roles and internships.**
+
+**[LinkedIn](https://www.linkedin.com/in/jcaustria/)**　·　**[Email](mailto:johnaustria4808@gmail.com)**　·　**[All repositories](https://github.com/JcXplore?tab=repositories)**
+
+## Selected projects
+
+<p>
+<a href="https://github.com/JcXplore/SignLanguage-ML-"><picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/atlas/signbridge-mobile-dark.webp">
+  <source media="(max-width: 700px)" srcset="assets/atlas/signbridge-mobile.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/atlas/signbridge-dark.webp">
+  <img src="assets/atlas/signbridge.webp" width="100%" alt="SignBridge translates 105 Filipino Sign Language words and phrases into text and speech offline. 96% top-1 test accuracy. Open the repository.">
+</picture></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jcaustria/"><img src="assets/badge-linkedin.svg" alt="LinkedIn" /></a>
-  <a href="mailto:johnaustria4808@gmail.com"><img src="assets/badge-email.svg" alt="Email" /></a>
-  <a href="https://github.com/JcXplore?tab=repositories"><img src="assets/badge-github.svg" alt="GitHub repositories" /></a>
+I built [**SignBridge**](https://github.com/JcXplore/SignLanguage-ML-) with React Native, Kotlin and MediaPipe. The camera feed stays on the device. The model reached [**96% top-1 accuracy** on 426 held-out test clips](https://github.com/JcXplore/SignLanguage-ML-/blob/main/FSL/assets/models/fsl105/metrics.md).
+
+<sub>The sample frame and test clips come from <a href="https://data.mendeley.com/datasets/48y2y99mb9/2">FSL-105</a> by Isaiah Jassen Tupal (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</sub>
+
+<p>
+<a href="https://github.com/JcXplore/FurnituneMobile"><picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/atlas/furnitune-mobile-dark.webp">
+  <source media="(max-width: 700px)" srcset="assets/atlas/furnitune-mobile.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/atlas/furnitune-dark.webp">
+  <img src="assets/atlas/furnitune.webp" width="49%" alt="FurniTune · Furniture recommendations and a cart that syncs across devices. Open the repository.">
+</picture></a>
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/atlas/genesis-mobile-dark.webp">
+  <source media="(max-width: 700px)" srcset="assets/atlas/genesis-mobile.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/atlas/genesis-dark.webp">
+  <img src="assets/atlas/genesis.webp" width="49%" alt="Genesis · A digital gallery with watermarked previews and private originals.">
+</picture>
 </p>
 
-## 🦇 About Me
+- [**FurniTune**](https://github.com/JcXplore/FurnituneMobile) uses CLIP and FAISS to find similar furniture. Firestore syncs the cart across web and mobile.
+- **Genesis** gives artists control over who can access their original files. I built it with Next.js, TypeScript and Supabase.
 
-I'm **John Christian Austria**, an **AI engineer** from Tarlac, Philippines. I build web and mobile
-applications, and bring in AI and ML where they make the app better.
+<details>
+<summary><strong>More projects and contributions</strong></summary>
 
-- 🎓 **BS Information Technology, Cum Laude**, Tarlac State University (2026)
-- 🏛️ **Intern**, PGT Governor's Office (Feb to May 2026)
-- 🔦 **Open to** junior developer roles and internships
+- [**OpenShorts**](https://github.com/JcXplore/openshort) · I added support for clipping long videos and live streams, fixed caption layouts and simplified the Docker build.
+- **ChatFox** · A university assistant that retrieves relevant passages from Tarlac State University documents to answer student questions.
+- **AI-Driven Task &amp; Inbox Organizer** · An n8n workflow that turns notes into content ideas, routes them for approval and schedules approved ideas in Google Calendar.
 
-## 🦇 Tech Stack
+</details>
 
-**Frontend & Mobile**: React Native, React, Vite, Tailwind CSS, HTML, CSS, JavaScript
+## Education and experience
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,js" alt="React, Vite, Tailwind CSS, HTML, CSS, JavaScript" />
+**Tarlac State University** · July 2026<br>
+BS in Information Technology, *Cum Laude*
 
-**Backend**: Node.js, Express, Python, FastAPI, C#/.NET, Java
+**PGT Governor’s Office** · February to May 2026<br>
+As an intern, I tracked document approvals and organized provincial records.
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,cs,dotnet,java" alt="Node.js, Express, Python, FastAPI, C#, .NET, Java" />
+<details>
+<summary><strong>Tools and technologies</strong></summary>
 
-**Data, Cloud & Tools**: Firestore, MongoDB, PostgreSQL, MySQL, AWS S3, Docker, Git, n8n (workflow automation)
+- **Web and mobile** · React Native, Expo, React, Next.js, TypeScript, JavaScript, Vite, Tailwind CSS, HTML, CSS
+- **Backend** · Python, FastAPI, Node.js, Express, C#/.NET, Java, Kotlin
+- **AI and machine learning** · TensorFlow, MediaPipe, CLIP, FAISS
+- **Data and infrastructure** · PostgreSQL, Supabase, Firestore, MongoDB, MySQL, AWS S3, Docker, Git, n8n
 
-<img src="https://skillicons.dev/icons?i=firebase,mongodb,postgres,mysql,aws,docker,git" alt="Firebase, MongoDB, PostgreSQL, MySQL, AWS, Docker, Git" /> <img src="assets/icon-n8n.svg" width="48" height="48" alt="n8n" />
-
-## 🦇 Featured Projects
-
-<table>
-  <tr>
-    <td><a href="https://github.com/JcXplore/SignLanguage-ML-"><img src="assets/card-signbridge.svg" width="400" alt="SignBridge: reads Filipino Sign Language from the camera into text and speech, offline. Expo, MediaPipe, on-device ML." /></a></td>
-    <td><a href="https://github.com/JcXplore/FurnituneMobile"><img src="assets/card-furnitune.svg" width="400" alt="FurniTune: furniture shopping app with an AI recommender using embeddings and FAISS. Firestore, FastAPI." /></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/JcXplore/openshort"><img src="assets/card-openshorts.svg" width="400" alt="OpenShorts: cuts long videos into vertical Shorts, TikToks and Reels. MIT, self-hostable. Whisper, FFmpeg, Docker." /></a></td>
-    <td><img src="assets/card-chatfox.svg" width="400" alt="ChatFox: university AI assistant that answers from Tarlac State University's own documents using RAG. MongoDB, OpenAI. Repository coming soon." /></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><img src="assets/card-n8n.svg" width="400" alt="AI-Driven Task &amp; Inbox Organizer, an n8n workflow: Gemini organizes creators' raw notes into structured ideas, saves them to Google Sheets and emails the admin, who approves, rejects or asks for revisions. Approved ideas get an OpenAI-drafted reply, a Google Calendar booking and a Gmail confirmation. Repository coming soon." /></td>
-  </tr>
-</table>
-
-<!-- Owner: JcXplore. Last reviewed 2026-11-26.
-     Review when: you accept a job (remove the "Open to" badge and line), ship or retire a project,
-     publish ChatFox (re-link its card and restore "View repository" in card-chatfox.svg), or start a new job search.
-     Cards, badges and banner are generated SVGs in assets/ (Gotham-noir theme). -->
+</details>
